@@ -63,8 +63,8 @@ local InsisUserConfig = {
     n_save = "<leader>w", -- :w
     n_force_quit = "<leader>q", -- :qa!
     -- quick move
-    n_v_5j = "<C-j>",
-    n_v_5k = "<C-k>",
+    -- n_v_5j = "<C-j>",
+    -- n_v_5k = "<C-k>",
     n_v_10k = "<C-u>",
     n_v_10j = "<C-d>",
     terminal_to_normal = "<Esc>",
